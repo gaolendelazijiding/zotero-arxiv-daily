@@ -5,6 +5,211 @@ zotero:
   ignore_path: null # A list of glob patterns marking the Zotero collections that should be excluded. Example: ["2026/ignore/**","archive/**"]
 
 source:
+  crossref:
+    enabled: true
+    issns:
+      - "0003-3472"  # Animal Behaviour
+      - "1432-0762"  # Behavioral Ecology and Sociobiology
+      - "0275-2565"  # American Journal of Primatology
+      - "0164-0291"  # International Journal of Primatology
+      - "1471-2954"  # Proceedings of the Royal Society B: Biological Sciences
+      - "0005-7959"  # Behaviour
+      - "1000-1050"  # 兽类学报
+      - "0001-4966"  # The Journal of the Acoustical Society of America
+      - "2045-7758"  # Ecology and Evolution
+      - "0179-1613"  # Ethology
+      - "1744-9561"  # Biology Letters
+      - "0952-4622"  # Bioacoustics
+      - "0960-9822"  # Current Biology
+      - "2396-9814"  # Current Zoology
+      - "1749-4877"  # Integrative Zoology
+      - "1932-6203"  # PLOS ONE
+      - "0027-8424"  # Proceedings of the National Academy of Sciences
+      - "2054-5703"  # Royal Society Open Science
+      - "0036-8075"  # Science
+      - "1045-2249"  # Behavioral Ecology
+      - "0015-5713"  # Folia Primatologica
+      - "2051-3933"  # Movement Ecology
+      - "0032-8332"  # Primates
+      - "0962-8452"  # Proceedings of the Royal Society of London. Series B: Biological Sciences
+      - "2045-2322"  # Scientific Reports
+      - "0019-1019"  # Ibis
+      - "2041-1723"  # Nature Communications
+      - "0962-8436"  # Philosophical Transactions of the Royal Society B: Biological Sciences
+      - "0169-5347"  # Trends in Ecology & Evolution
+      - "0250-3263"  # 动物学杂志
+      - "1000-7083"  # 四川动物
+      - "1435-9448"  # Animal Cognition
+      - "0014-3820"  # Evolution
+      - "1742-9994"  # Frontiers in Zoology
+      - "0010-5422"  # The Condor
+      - "2095-8137"  # Zoological Research
+      - "1096-8644"  # American Journal of Physical Anthropology
+      - "0077-8923"  # Annals of the New York Academy of Sciences
+      - "0376-6357"  # Behavioural Processes
+      - "0006-3207"  # Biological Conservation
+      - "0021-8790"  # Journal of Animal Ecology
+      - "0340-7594"  # Journal of Comparative Physiology A
+      - "1477-9145"  # Journal of Experimental Biology
+      - "0022-2372"  # Journal of Mammalogy
+      - "2193-7192"  # Journal of Ornithology
+      - "0022-5193"  # Journal of Theoretical Biology
+      - "2692-7691"  # American Journal of Biological Anthropology
+      - "0010-0277"  # Cognition
+      - "0012-9658"  # Ecology
+      - "1664-1078"  # Frontiers in Psychology
+      - "2351-9894"  # Global Ecology and Conservation
+      - "2589-0042"  # iScience
+      - "1548-7660"  # Journal of Statistical Software
+      - "0952-8369"  # Journal of Zoology
+      - "1864-1547"  # Mammalia
+      - "2041-210X"  # Methods in Ecology and Evolution
+      - "0003-0147"  # The American Naturalist
+      - "1001-6600"  # 广西师范大学学报（自然科学版）
+      - "1000-0933"  # 生态学报
+      - "1000-4890"  # 生态学杂志
+      - "1872-2032"  # Acta Ecologica Sinica
+      - "0873-9749"  # Acta Ethologica
+      - "0001-3765"  # Anais da Academia Brasileira de Ciências
+      - "1554-3528"  # Behavior Research Methods
+      - "0024-4066"  # Biological Journal of The Linnean Society
+      - "1464-7931"  # Biological Reviews
+      - "0169-3867"  # Biology & Philosophy
+      - "2046-6390"  # Biology Open
+      - "0006-3568"  # BioScience
+      - "1741-7007"  # BMC biology
+      - "1471-2148"  # BMC Evolutionary Biology
+      - "0008-4301"  # Canadian Journal of Zoology
+      - "0364-0213"  # Cognitive Science
+      - "2399-3642"  # Communications Biology
+      - "1574-9541"  # Ecological Informatics
+      - "2296-701X"  # Frontiers in Ecology and Evolution
+      - "1662-453X"  # Frontiers in Neuroscience
+      - "1337-7892"  # Glottotheory
+      - "0908-8857"  # Journal of Avian Biology
+      - "1752-993X"  # Journal of Plant Ecology
+      - "0947-5745"  # Journal of Zoological Systematics and Evolutionary Research
+      - "0730-7829"  # Music Perception: An Interdisciplinary Journal
+      - "0028-0836"  # Nature
+      - "0149-7634"  # Neuroscience & Biobehavioral Reviews
+      - "0031-9384"  # Physiology & Behavior
+      - "1545-7885"  # PLOS Biology
+      - "0004-8038"  # The Auk
+      - "0028-1042"  # The Science of Nature
+      - "0944-2006"  # Zoology
+      - "1000-0739"  # 动物分类学报
+      - "1008-3464"  # 广西农业生物科学
+      - "1000-5463"  # 华南师范大学学报（自然科学版）
+      - "1000-5862"  # 江西师范大学学报（自然科学版）
+      - "1672-6472"  # 菌物学报
+      - "1000-7857"  # 科技导报
+      - "1673-890X"  # 南方农业
+      - "1000-3193"  # 人类学学报
+      - "0006-3193"  # 生物学通报
+      - "2095-1736"  # 生物学杂志
+      - "1230-3976"  # Acta Biologica
+      - "0003-1569"  # American Zoologist
+      - "0962-7286"  # Animal Welfare
+      - "2076-2615"  # Animals
+      - "0147-006X"  # Annual Review of Neuroscience
+      - "0066-4308"  # Annual Review of Psychology
+      - "0168-1591"  # Applied Animal Behaviour Science
+      - "2095-0357"  # Asian Herpetological Research
+      - "1742-9536"  # Australian Journal of Psychology
+      - "0005-8580"  # Bell System Technical Journal
+      - "0960-3115"  # Biodiversity and Conservation
+      - "0006-3444"  # Biometrika
+      - "0006-3606"  # Biotropica
+      - "0156-1383"  # Bird Behavior
+      - "0006-3657"  # Bird Study
+      - "1472-6785"  # BMC Ecology
+      - "2730-7182"  # BMC Ecology and Evolution
+      - "0006-8977"  # Brain, Behavior and Evolution
+      - "1076-2787"  # Complexity
+      - "0959-4388"  # Current Opinion in Neurobiology
+      - "1363-755X"  # Developmental science
+      - "1424-2818"  # Diversity
+      - "1472-4642"  # Diversity and Distributions
+      - "0906-7590"  # Ecography
+      - "1476-945X"  # Ecological Complexity
+      - "0304-3800"  # Ecological Modelling
+      - "0158-4197"  # Emu - Austral Ornithology
+      - "0269-7491"  # Environmental Pollution
+      - "0394-9370"  # Ethology Ecology & Evolution
+      - "1090-5138"  # Evolution and Human Behavior
+      - "1664-302X"  # Frontiers in Microbiology
+      - "0269-8463"  # Functional Ecology
+      - "2160-1836"  # G3 Genes|Genomes|Genetics
+      - "2625-8226"  # Glottometrics
+      - "0378-5955"  # Hearing Research
+      - "0018-067X"  # Heredity
+      - "0018-0831"  # Herpetologica
+      - "2168-6831"  # IEEE Geoscience and Remote Sensing Magazine
+      - "2996-9506"  # Imetaomics
+      - "1540-7063"  # Integrative and Comparative Biology
+      - "0021-1753"  # Isis
+      - "1827-4765"  # Journal of Anthropological Sciences
+      - "0021-8901"  # Journal of Applied Ecology
+      - "0021-9762"  # Journal of Clinical Psychology
+      - "1939-2087"  # Journal of Comparative Psychology
+      - "1010-061X"  # Journal of Evolutionary Biology
+      - "0022-0981"  # Journal of Experimental Marine Biology and Ecology
+      - "0304-3894"  # Journal of Hazardous Materials
+      - "0259-9791"  # Journal of Mathematical Chemistry
+      - "0022-3034"  # Journal of Neurobiology
+      - "2475-9066"  # Journal of Open Source Software
+      - "0300-5577"  # Journal of Perinatal Medicine
+      - "0095-4470"  # Journal of Phonetics
+      - "0929-6174"  # Journal of Quantitative Linguistics
+      - "1092-4388"  # Journal of Speech, Language, and Hearing Research
+      - "0022-5061"  # Journal of the History of the Behavioral Sciences
+      - "1742-5689"  # Journal of the Royal Society Interface
+      - "1369-7412"  # Journal of The Royal Statistical Society Series B: Statistical Methodology
+      - "0039-0526"  # Journal of the Royal Statistical Society: Series D (The Statistician)
+      - "0921-2973"  # Landscape Ecology
+      - "0097-8507"  # Language
+      - "1616-5047"  # Mammalian Biology
+      - "1029-8649"  # Musicae Scientiae
+      - "2397-3374"  # Nature Human Behaviour
+      - "1471-003X"  # Nature Reviews Neuroscience
+      - "2732-4613"  # Ornithology
+      - "0030-6053"  # Oryx
+      - "2167-8359"  # PeerJ
+      - "0301-0066"  # Perception
+      - "1549-1676"  # PLOS Medicine
+      - "0898-6207"  # Primate Conservation
+      - "1430-2772"  # Psychological Research
+      - "1069-9384"  # Psychonomic Bulletin & Review
+      - "0034-4257"  # Remote Sensing of Environment
+      - "2367-7163"  # Research Ideas and Outcomes
+      - "2375-2548"  # Science Advances
+      - "0036-8326"  # Science Education
+      - "0048-9697"  # Science of The Total Environment
+      - "2052-4463"  # Scientific Data
+      - "0037-1998"  # Semiotica
+      - "2073-4859"  # The R Journal
+      - "0084-5620"  # The Transactions of the Zoological Society of London
+      - "1559-4491"  # The Wilson Journal of Ornithology
+      - "0167-7411"  # Topoi
+      - "1364-6613"  # Trends in Cognitive Sciences
+      - "2571-631X"  # Vibration
+      - "2073-4441"  # Water
+      - "1939-5078"  # WIREs Cognitive Science
+      - "0044-3573"  # Zeitschrift für Tierpsychologie
+      - "1367-9430"  # Animal Conservation
+      - "2150-8925"  # Ecosphere
+      - "1461-023X"  # Ecology Letters
+      - "1470-160X"  # Ecological Indicators
+      - "1755-263X"  # Conservation Letters
+      - "0020-7128"  # International Journal of Biometeorology
+      - "1051-0761"  # Ecological Applications
+      - "0022-541X"  # The Journal of Wildlife Management
+      - "0266-4674"  # Journal of Tropical Ecology
+      - "0305-1838"  # Mammal Review
+      - "1035-3712"  # Wildlife Research
+      - "2050-3385"  # Animal Biotelemetry
+      - "2056-3485"  # Remote Sensing in Ecology and Conservation
+      - "2732-4621"  # Ornithological Applications
   arxiv:
     category: null # The categories of target arxiv papers. Find the abbr of your research area from [here](https://arxiv.org/category_taxonomy). Example: ["cs.AI","cs.CV","cs.LG","cs.CL"]
     include_cross_list: false # Whether to include arXiv cross-list papers in subscribed categories. Example: true
