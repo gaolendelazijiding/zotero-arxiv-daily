@@ -21,7 +21,9 @@ class JournalRetriever(BaseRetriever):
             retry = Retry(total=3, backoff_factor=1, status_forcelist=(429, 500, 502, 503, 504))
             session.mount("https://", HTTPAdapter(max_retries=retry))
             session.headers.update(ChemrxivRetriever.request_headers)
-            for issn in self.retriever_config.issns:
+            journals = list(self.retriever_config.get("journal_watchlist", []))
+            journals.extend(self.retriever_config.get("issns", []))
+            for issn in dict.fromkeys(journals):
                 url = f"https://api.crossref.org/journals/{quote(str(issn), safe='-')}/works"
                 params = {"filter": f"type:journal-article,from-created-date:{day},until-created-date:{day}",
                           "rows": 100, "cursor": "*"}
@@ -49,4 +51,3 @@ class JournalRetriever(BaseRetriever):
         return Paper(source=self.name, title=title, authors=[a for a in authors if a],
                      abstract=ChemrxivRetriever._clean_text(raw_paper.get("abstract")),
                      url="https://doi.org/" + raw_paper["DOI"])
-

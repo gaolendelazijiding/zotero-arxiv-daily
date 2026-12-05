@@ -7,7 +7,9 @@ zotero:
 source:
   crossref:
     enabled: true
-    issns:
+    # Repository subscriptions are combined with extra ISSNs from CUSTOM_CONFIG.
+    issns: []
+    journal_watchlist:
       - "0003-3472"  # Animal Behaviour
       - "1432-0762"  # Behavioral Ecology and Sociobiology
       - "0275-2565"  # American Journal of Primatology
